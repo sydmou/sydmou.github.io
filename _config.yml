@@ -22,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Hao Zhang<br>张昊"
-  avatar           : "images/个人照片.jpg"
+  avatar           : "images/avatar.jpg"
   bio              : "Researcher, XU Exponential University of Applied Sciences GmbH"
   location         : "Berlin, Germany"
   employer         :

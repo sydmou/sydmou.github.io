@@ -82,9 +82,10 @@ body.academic-home { color: var(--ink); background: #fff; line-height: 1.7; }
 .author__avatar img {
   width: 150px;
   max-width: 150px;
-  height: 188px;
+  height: 150px;
   margin: 0;
-  border-radius: 16px;
+  object-fit: cover;
+  border-radius: 50%;
   border: 0;
   outline: 1px solid #e3e8ed;
   box-shadow: none;
@@ -167,7 +168,7 @@ body.academic-home { color: var(--ink); background: #fff; line-height: 1.7; }
   #main { display: block; padding: 0 20px; margin-top: 25px; }
   #main > .sidebar { position: static; border: 0; margin-bottom: 30px; }
   .profile_box { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 18px; align-items: center; }
-  .author__avatar img { width: 90px; height: 113px; min-width: 0; border-radius: 11px; }
+  .author__avatar img { width: 90px; height: 90px; min-width: 0; border-radius: 50%; }
   .sidebar .author__name { font-size: 23px; margin: 0 0 10px; }
   .author__name span { font-size: 17px; margin-top: 5px; }
   .sidebar .author__bio { font-size: 12px; margin: 0; }
