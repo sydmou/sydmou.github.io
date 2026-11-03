@@ -197,6 +197,6 @@ Jieyu An, Wan Mohd Nazmee Wan Zainon, **Zhang Hao**
 
 <span data-i18n="services.intro">Serving as a reviewer for multiple SCI/EI journals and top AI conferences.</span>
 
-<span data-i18n="services.journals">**Journals:** *Discover Artificial Intelligence*, *Cluster Computing*, *The Journal of Supercomputing*, *Frontiers in Communication*, *IEEE/ACM Transactions on Audio, Speech, and Language Processing*.</span>
+<span data-i18n="services.journals">**Journals:** *Discover Artificial Intelligence*, *Cluster Computing*, *The Journal of Supercomputing*, *Frontiers in Artificial Intelligence*, *Frontiers in Communication*, *IEEE/ACM Transactions on Audio, Speech, and Language Processing*.</span>
 
 <span data-i18n="services.conferences">**Conferences:** *NeurIPS 2026*, *KDD 2027*.</span>

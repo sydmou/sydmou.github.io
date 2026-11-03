@@ -93,7 +93,7 @@
       "honors.1": "<strong>2024.</strong> X.Lab 年度之星，XU &amp; X.lab。",
 
       "services.intro": "担任多本 SCI/EI 期刊与顶级 AI 会议的审稿人。",
-      "services.journals": "<strong>期刊：</strong><em>Discover Artificial Intelligence</em>、<em>Cluster Computing</em>、<em>The Journal of Supercomputing</em>、<em>Frontiers in Communication</em>、<em>IEEE/ACM Transactions on Audio, Speech, and Language Processing</em>。",
+      "services.journals": "<strong>期刊：</strong><em>Discover Artificial Intelligence</em>、<em>Cluster Computing</em>、<em>The Journal of Supercomputing</em>、<em>Frontiers in Artificial Intelligence</em>、<em>Frontiers in Communication</em>、<em>IEEE/ACM Transactions on Audio, Speech, and Language Processing</em>。",
       "services.conferences": "<strong>会议：</strong><em>NeurIPS 2026</em>、<em>KDD 2027</em>.",
       "pub.meta.infosci": "中科院1区TOP",
       "pub.meta.csr": "中科院1区TOP",
@@ -175,7 +175,7 @@
       "honors.1": "<strong>2024.</strong> X.Lab Year Star, XU &amp; X.lab.",
 
       "services.intro": "Tätig als Gutachter für mehrere SCI/EI-Zeitschriften und führende KI-Konferenzen.",
-      "services.journals": "<strong>Zeitschriften:</strong> <em>Discover Artificial Intelligence</em>, <em>Cluster Computing</em>, <em>The Journal of Supercomputing</em>, <em>Frontiers in Communication</em>, <em>IEEE/ACM Transactions on Audio, Speech, and Language Processing</em>.",
+      "services.journals": "<strong>Zeitschriften:</strong> <em>Discover Artificial Intelligence</em>, <em>Cluster Computing</em>, <em>The Journal of Supercomputing</em>, <em>Frontiers in Artificial Intelligence</em>, <em>Frontiers in Communication</em>, <em>IEEE/ACM Transactions on Audio, Speech, and Language Processing</em>.",
       "services.conferences": "<strong>Konferenzen:</strong> <em>NeurIPS 2026</em>, <em>KDD 2027</em>.",
 
       "ui.skip": "Zum Inhalt springen",
