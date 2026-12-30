@@ -98,7 +98,7 @@
 
       "services.intro": "担任多本 SCI/EI 期刊与顶级 AI 会议的审稿人。",
       "services.journals": "<strong>期刊：</strong><em>Discover Artificial Intelligence</em>、<em>Cluster Computing</em>、<em>The Journal of Supercomputing</em>、<em>Frontiers in Artificial Intelligence</em>、<em>Frontiers in Communication</em>、<em>IEEE/ACM Transactions on Audio, Speech, and Language Processing</em>。",
-      "services.conferences": "<strong>会议：</strong><em>NeurIPS 2026</em>、<em>KDD 2027</em>.",
+      "services.conferences": "<strong>会议：</strong><em>NeurIPS 2026</em>（4 篇）、<em>KDD 2027</em>（4 篇）、<em>WWW 2027</em>（4 篇）、<em>CVPR 2027</em>（1 篇）。",
       "pub.meta.infosci": "中科院1区TOP",
       "pub.meta.csr": "中科院1区TOP",
 
@@ -184,7 +184,7 @@
 
       "services.intro": "Tätig als Gutachter für mehrere SCI/EI-Zeitschriften und führende KI-Konferenzen.",
       "services.journals": "<strong>Zeitschriften:</strong> <em>Discover Artificial Intelligence</em>, <em>Cluster Computing</em>, <em>The Journal of Supercomputing</em>, <em>Frontiers in Artificial Intelligence</em>, <em>Frontiers in Communication</em>, <em>IEEE/ACM Transactions on Audio, Speech, and Language Processing</em>.",
-      "services.conferences": "<strong>Konferenzen:</strong> <em>NeurIPS 2026</em>, <em>KDD 2027</em>.",
+      "services.conferences": "<strong>Konferenzen:</strong> <em>NeurIPS 2026</em> (4), <em>KDD 2027</em> (4), <em>WWW 2027</em> (4), <em>CVPR 2027</em> (1).",
 
       "ui.skip": "Zum Inhalt springen",
       "ui.visits": "Seitenaufrufe gesamt",

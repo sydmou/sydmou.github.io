@@ -225,4 +225,4 @@ Jieyu An, Wan Mohd Nazmee Wan Zainon, **Zhang Hao**
 
 <span data-i18n="services.journals">**Journals:** *Discover Artificial Intelligence*, *Cluster Computing*, *The Journal of Supercomputing*, *Frontiers in Artificial Intelligence*, *Frontiers in Communication*, *IEEE/ACM Transactions on Audio, Speech, and Language Processing*.</span>
 
-<span data-i18n="services.conferences">**Conferences:** *NeurIPS 2026*, *KDD 2027*.</span>
+<span data-i18n="services.conferences">**Conferences:** *NeurIPS 2026* (4), *KDD 2027* (4), *WWW 2027* (4), *CVPR 2027* (1).</span>
