@@ -48,13 +48,14 @@ redirect_from:
 <h2 class="section-title" id="-news">🔥 <span data-i18n="sec.news">News</span></h2>
 
 <div class="news-list" markdown="1">
-- <span class="entry-date" data-i18n="news.1.date">Nov 2026.</span><span class="entry-detail" data-i18n="news.1.body">Our paper, *When Popularity Skews Contrastive Learning: Popularity-Debiased Contrastive Collaborative Filtering via Gradient Recalibration*, was accepted by the *33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2027)*.</span>
-- <span class="entry-date" data-i18n="news.2.date">Jun 2026.</span><span class="entry-detail" data-i18n="news.2.body">**Key responsibilities at XU:** Robotics Innovation, Applied Research &amp; Teaching — leading student hands-on training with industrial robot partners, the university procurement of quadruped and humanoid robots, and the integration of robotics into the Industry 4.0, Smart Product Design and Smart Service Design courses.</span>
-- <span class="entry-date" data-i18n="news.3.date">May 2026.</span><span class="entry-detail" data-i18n="news.3.body">I completed my Ph.D. in the School of Computer Science at Universiti Sains Malaysia.</span>
-- <span class="entry-date" data-i18n="news.4.date">Apr 2026.</span><span class="entry-detail" data-i18n="news.4.body">Our paper, *Tree-CoT-RT: An Explainable Multi-Path Tree-Guided Chain-of-Thought and Reinforcement Learning Framework for Aspect Sentiment Quad Prediction*, was accepted by *Findings of ACL 2026*.</span>
-- <span class="entry-date" data-i18n="news.5.date">Jan 2026.</span><span class="entry-detail" data-i18n="news.5.body">Our survey paper, *A Survey of Large Language Models for Legal Tasks: Progress, Prospects and Challenges*, was published in *Computer Science Review*.</span>
-- <span class="entry-date" data-i18n="news.6.date">Dec 2025.</span><span class="entry-detail" data-i18n="news.6.body">Our paper, *SolEval: Benchmarking Large Language Models for Repository-level Solidity Smart Contract Generation*, was accepted by the *EMNLP 2025 Main Conference*.</span>
-- <span class="entry-date" data-i18n="news.7.date">Oct 2025.</span><span class="entry-detail" data-i18n="news.7.body">I started serving as a Visiting Researcher at XU Exponential University of Applied Sciences GmbH.</span>
+- <span class="entry-date" data-i18n="news.1.date">Dec 2026.</span><span class="entry-detail" data-i18n="news.1.body">Our paper, *RESCUE-BENCH: Towards Relation-Aware Multi-Party Emotional Support Conversation Systems*, was published in the *Findings of IJCNLP-AACL 2026* (pp. 1475–1518).</span>
+- <span class="entry-date" data-i18n="news.2.date">Nov 2026.</span><span class="entry-detail" data-i18n="news.2.body">Our paper, *When Popularity Skews Contrastive Learning: Popularity-Debiased Contrastive Collaborative Filtering via Gradient Recalibration*, was accepted by the *33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2027)*.</span>
+- <span class="entry-date" data-i18n="news.3.date">Jun 2026.</span><span class="entry-detail" data-i18n="news.3.body">**Key responsibilities at XU:** Robotics Innovation, Applied Research &amp; Teaching — leading student hands-on training with industrial robot partners, the university procurement of quadruped and humanoid robots, and the integration of robotics into the Industry 4.0, Smart Product Design and Smart Service Design courses.</span>
+- <span class="entry-date" data-i18n="news.4.date">May 2026.</span><span class="entry-detail" data-i18n="news.4.body">I completed my Ph.D. in the School of Computer Science at Universiti Sains Malaysia.</span>
+- <span class="entry-date" data-i18n="news.5.date">Apr 2026.</span><span class="entry-detail" data-i18n="news.5.body">Our paper, *Tree-CoT-RT: An Explainable Multi-Path Tree-Guided Chain-of-Thought and Reinforcement Learning Framework for Aspect Sentiment Quad Prediction*, was accepted by *Findings of ACL 2026*.</span>
+- <span class="entry-date" data-i18n="news.6.date">Jan 2026.</span><span class="entry-detail" data-i18n="news.6.body">Our survey paper, *A Survey of Large Language Models for Legal Tasks: Progress, Prospects and Challenges*, was published in *Computer Science Review*.</span>
+- <span class="entry-date" data-i18n="news.7.date">Dec 2025.</span><span class="entry-detail" data-i18n="news.7.body">Our paper, *SolEval: Benchmarking Large Language Models for Repository-level Solidity Smart Contract Generation*, was accepted by the *EMNLP 2025 Main Conference*.</span>
+- <span class="entry-date" data-i18n="news.8.date">Oct 2025.</span><span class="entry-detail" data-i18n="news.8.body">I started serving as a Visiting Researcher at XU Exponential University of Applied Sciences GmbH.</span>
 </div>
 
 <div class="anchor" id="publications"></div>
@@ -94,6 +95,18 @@ Congqing He, Haichuan Hu, **Hao Zhang**, Yuquan Le, Jiawei Wang, Jacky Chi Kit N
 **Hao Zhang**, Jiahao Wang, Zhenke Duan, Xin Yin, Haichuan Hu, Hualong Chen, Congqing He, Yike Tan, Yu-N Cheah
 
 **Findings of the Association for Computational Linguistics: ACL 2026**, CCF A
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='/images/pub-rescue.svg' alt="RESCUE-BENCH cover" loading="lazy"></div></div>
+<div class='paper-box-text' markdown="1">
+<div class="publication-venue">IJCNLP-AACL 2026</div>
+
+[RESCUE-BENCH: Towards Relation-Aware Multi-Party Emotional Support Conversation Systems](https://doi.org/10.18653/2026.findings-aacl.76)
+
+Haichuan Hu, Yang Xiao, Mingni Tang, Jiawen Duan, Quanjun Zhang, Congqing He, **Hao Zhang**, Jiashuo Wang, Johan F. Hoorn, Wenjie Li
+
+**Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026**, pp. 1475–1518
 </div>
 </div>
 
