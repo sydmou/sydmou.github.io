@@ -19,7 +19,7 @@ redirect_from:
 
 <span data-i18n="bio.p2">I received my Ph.D. in Artificial Intelligence from Universiti Sains Malaysia (USM). Prior to that, I obtained my M.S. and B.S. degrees in Computer Science from the International University of SUPINFO, Paris, France.</span>
 
-<span data-i18n="bio.p3">My research interests include natural language processing (NLP), large language models (LLMs), sentiment analysis, information extraction, explainable AI, and trustworthy AI. My research has focused on Aspect-Based Sentiment Analysis (ABSA), Aspect-Category-Opinion-Sentiment Quadruple Extraction (ACOSQE), Chain-of-Thought reasoning, and AI-driven information processing. I have published 10+ papers in SCI journals and top international AI conferences such as *Computer Science Review*, *Artificial Intelligence Review*, *EMNLP*, and *ACL*. More details can be found on my [Google Scholar](https://scholar.google.com/citations?user=crmoLvMAAAAJ).</span>
+<span data-i18n="bio.p3">My research interests include natural language processing (NLP), large language models (LLMs), sentiment analysis, information extraction, explainable AI, and trustworthy AI. My research has focused on Aspect-Based Sentiment Analysis (ABSA), Aspect-Category-Opinion-Sentiment Quadruple Extraction (ACOSQE), Chain-of-Thought reasoning, and AI-driven information processing. I have published 10+ papers in SCI journals and top international AI conferences such as *Computer Science Review*, *Artificial Intelligence Review*, *EMNLP*, *ACL*, and *KDD*. More details can be found on my [Google Scholar](https://scholar.google.com/citations?user=crmoLvMAAAAJ).</span>
 
 </div>
 
