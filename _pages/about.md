@@ -215,7 +215,7 @@ Jieyu An, Wan Mohd Nazmee Wan Zainon, **Zhang Hao**
 
 <h2 class="section-title" id="-honors-and-awards">🎖 <span data-i18n="sec.honors">Honors and Awards</span></h2>
 
-- <span data-i18n="honors.1">**2024.** X.Lab Year Star, XU & X.lab.</span>
+- <span data-i18n="honors.1">**2026.** X.Lab Year Star, XU & X.lab.</span>
 
 <div class="anchor" id="academic-services"></div>
 

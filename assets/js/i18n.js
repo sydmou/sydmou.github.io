@@ -94,7 +94,7 @@
       "news.8.date": "2025年10月",
       "news.8.body": "我开始在 XU Exponential University of Applied Sciences GmbH 担任访问研究员。",
 
-      "honors.1": "<strong>2024.</strong> X.Lab 年度之星，XU &amp; X.lab。",
+      "honors.1": "<strong>2026.</strong> X.Lab 年度之星，XU &amp; X.lab。",
 
       "services.intro": "担任多本 SCI/EI 期刊与顶级 AI 会议的审稿人。",
       "services.journals": "<strong>期刊：</strong><em>Discover Artificial Intelligence</em>、<em>Cluster Computing</em>、<em>The Journal of Supercomputing</em>、<em>Frontiers in Artificial Intelligence</em>、<em>Frontiers in Communication</em>、<em>IEEE/ACM Transactions on Audio, Speech, and Language Processing</em>。",
@@ -180,7 +180,7 @@
       "news.8.date": "Okt. 2025",
       "news.8.body": "Ich habe meine Tätigkeit als Visiting Researcher an der XU Exponential University of Applied Sciences GmbH aufgenommen.",
 
-      "honors.1": "<strong>2024.</strong> X.Lab Year Star, XU &amp; X.lab.",
+      "honors.1": "<strong>2026.</strong> X.Lab Year Star, XU &amp; X.lab.",
 
       "services.intro": "Tätig als Gutachter für mehrere SCI/EI-Zeitschriften und führende KI-Konferenzen.",
       "services.journals": "<strong>Zeitschriften:</strong> <em>Discover Artificial Intelligence</em>, <em>Cluster Computing</em>, <em>The Journal of Supercomputing</em>, <em>Frontiers in Artificial Intelligence</em>, <em>Frontiers in Communication</em>, <em>IEEE/ACM Transactions on Audio, Speech, and Language Processing</em>.",
