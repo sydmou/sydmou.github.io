@@ -48,17 +48,30 @@ redirect_from:
 <h2 class="section-title" id="-news">🔥 <span data-i18n="sec.news">News</span></h2>
 
 <div class="news-list" markdown="1">
-- <span class="entry-date" data-i18n="news.1.date">Jun 2026.</span><span class="entry-detail" data-i18n="news.1.body">**Key responsibilities at XU:** Robotics Innovation, Applied Research &amp; Teaching — leading student hands-on training with industrial robot partners, the university procurement of quadruped and humanoid robots, and the integration of robotics into the Industry 4.0, Smart Product Design and Smart Service Design courses.</span>
-- <span class="entry-date" data-i18n="news.2.date">May 2026.</span><span class="entry-detail" data-i18n="news.2.body">I completed my Ph.D. in the School of Computer Science at Universiti Sains Malaysia.</span>
-- <span class="entry-date" data-i18n="news.3.date">Apr 2026.</span><span class="entry-detail" data-i18n="news.3.body">Our paper, *Tree-CoT-RT: An Explainable Multi-Path Tree-Guided Chain-of-Thought and Reinforcement Learning Framework for Aspect Sentiment Quad Prediction*, was accepted by *Findings of ACL 2026*.</span>
-- <span class="entry-date" data-i18n="news.4.date">Jan 2026.</span><span class="entry-detail" data-i18n="news.4.body">Our survey paper, *A Survey of Large Language Models for Legal Tasks: Progress, Prospects and Challenges*, was published in *Computer Science Review*.</span>
-- <span class="entry-date" data-i18n="news.5.date">Dec 2025.</span><span class="entry-detail" data-i18n="news.5.body">Our paper, *SolEval: Benchmarking Large Language Models for Repository-level Solidity Smart Contract Generation*, was accepted by the *EMNLP 2025 Main Conference*.</span>
-- <span class="entry-date" data-i18n="news.6.date">Oct 2025.</span><span class="entry-detail" data-i18n="news.6.body">I started serving as a Visiting Researcher at XU Exponential University of Applied Sciences GmbH.</span>
+- <span class="entry-date" data-i18n="news.1.date">Nov 2026.</span><span class="entry-detail" data-i18n="news.1.body">Our paper, *When Popularity Skews Contrastive Learning: Popularity-Debiased Contrastive Collaborative Filtering via Gradient Recalibration*, was accepted by the *33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2027)*.</span>
+- <span class="entry-date" data-i18n="news.2.date">Jun 2026.</span><span class="entry-detail" data-i18n="news.2.body">**Key responsibilities at XU:** Robotics Innovation, Applied Research &amp; Teaching — leading student hands-on training with industrial robot partners, the university procurement of quadruped and humanoid robots, and the integration of robotics into the Industry 4.0, Smart Product Design and Smart Service Design courses.</span>
+- <span class="entry-date" data-i18n="news.3.date">May 2026.</span><span class="entry-detail" data-i18n="news.3.body">I completed my Ph.D. in the School of Computer Science at Universiti Sains Malaysia.</span>
+- <span class="entry-date" data-i18n="news.4.date">Apr 2026.</span><span class="entry-detail" data-i18n="news.4.body">Our paper, *Tree-CoT-RT: An Explainable Multi-Path Tree-Guided Chain-of-Thought and Reinforcement Learning Framework for Aspect Sentiment Quad Prediction*, was accepted by *Findings of ACL 2026*.</span>
+- <span class="entry-date" data-i18n="news.5.date">Jan 2026.</span><span class="entry-detail" data-i18n="news.5.body">Our survey paper, *A Survey of Large Language Models for Legal Tasks: Progress, Prospects and Challenges*, was published in *Computer Science Review*.</span>
+- <span class="entry-date" data-i18n="news.6.date">Dec 2025.</span><span class="entry-detail" data-i18n="news.6.body">Our paper, *SolEval: Benchmarking Large Language Models for Repository-level Solidity Smart Contract Generation*, was accepted by the *EMNLP 2025 Main Conference*.</span>
+- <span class="entry-date" data-i18n="news.7.date">Oct 2025.</span><span class="entry-detail" data-i18n="news.7.body">I started serving as a Visiting Researcher at XU Exponential University of Applied Sciences GmbH.</span>
 </div>
 
 <div class="anchor" id="publications"></div>
 
 <div class="publication-heading"><h2 class="section-title" id="-publications">📝 <span data-i18n="sec.publications">Publications</span></h2><a href="https://scholar.google.com/citations?user=crmoLvMAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a></div>
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='/images/pub-kdd27.svg' alt="KDD 2027 cover" loading="lazy"></div></div>
+<div class='paper-box-text' markdown="1">
+<div class="publication-venue">KDD 2027</div>
+
+<span class="pub-title">When Popularity Skews Contrastive Learning: Popularity-Debiased Contrastive Collaborative Filtering via Gradient Recalibration</span>
+
+Jiahao Wang, **Hao Zhang**, Qingshuai Wang, Yanbing Zhang, Kangkang Lu, Panpan Meng, Pu Yao, Noor Farizah Ibrahim, Kai Ma, Yadi Xu, Zurinahni Zainol
+
+**Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2027)**, CCF A
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='/images/pub-inf-sci.svg' alt="Information Sciences cover" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">

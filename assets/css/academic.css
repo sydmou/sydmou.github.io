@@ -147,7 +147,8 @@ body.academic-home { color: var(--ink); background: #fff; line-height: 1.7; }
 .publication-venue { display: inline-block; color: #547596; background: #edf3f9; border-radius: 3px; padding: 1px 7px; margin-bottom: 7px; font-size: 10px; font-weight: 700; letter-spacing: .02em; }
 .paper-box-text p { color: #6b7887; font-size: 13px; line-height: 1.7; margin: 0 0 5px; }
 .paper-box-text p:first-of-type { margin-bottom: 8px; }
-.paper-box-text p:first-of-type a { color: #2e5278; font-size: 16px; font-weight: 700; line-height: 1.6; text-decoration: none; }
+.paper-box-text p:first-of-type a,
+.paper-box-text p:first-of-type .pub-title { color: #2e5278; font-size: 16px; font-weight: 700; line-height: 1.6; text-decoration: none; }
 .paper-box-text p:first-of-type a:hover { text-decoration: underline; }
 .paper-box-text p strong { color: #4d5f72; }
 .page__content > ul:not(.cv-list) { padding-left: 20px; font-size: 14px; }
