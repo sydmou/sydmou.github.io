@@ -74,7 +74,7 @@ Jiahao Wang, **Hao Zhang**, Qingshuai Wang, Yanbing Zhang, Kangkang Lu, Panpan M
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='/images/pub-inf-sci.svg' alt="Information Sciences cover" loading="lazy"></div></div>
+<div class='paper-box paper-box--figure'><div class='paper-box-image'><div><a href='/images/pub-inf-sci.jpg' target='_blank' rel='noopener' title='Click to view full-size figure'><img src='/images/pub-inf-sci.jpg' alt="LLM4ELCM framework figure" loading='lazy'></a></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="publication-venue">Inf. Sci. 2026</div>
 
@@ -146,7 +146,7 @@ Chuanchuan Wang, Ahmad Sufril Azlan Mohamed, Xiao Yang, **Hao Zhang**, Xiang Li,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='/images/pub-textclf.svg' alt="Text classification review cover" loading="lazy"></div></div>
+<div class='paper-box paper-box--figure'><div class='paper-box-image'><div><a href='/images/pub-textclf.png' target='_blank' rel='noopener' title='Click to view full-size figure'><img src='/images/pub-textclf.png' alt="Text classification workflow figure" loading='lazy'></a></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="publication-venue">MTAP 2025</div>
 
