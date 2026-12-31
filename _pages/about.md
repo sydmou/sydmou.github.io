@@ -86,7 +86,7 @@ Congqing He, Haichuan Hu, **Hao Zhang**, Yuquan Le, Jiawei Wang, Jacky Chi Kit N
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='/images/pub-tree-cot-rt.svg' alt="Tree-CoT-RT cover" loading="lazy"></div></div>
+<div class='paper-box paper-box--figure'><div class='paper-box-image'><div><a href='/images/pub-tree-cot-rt.png' target='_blank' rel='noopener' title='Click to view full-size figure'><img src='/images/pub-tree-cot-rt.png' alt="Tree-CoT-RT framework figure" loading='lazy'></a></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="publication-venue">ACL 2026</div>
 
@@ -98,7 +98,7 @@ Congqing He, Haichuan Hu, **Hao Zhang**, Yuquan Le, Jiawei Wang, Jacky Chi Kit N
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='/images/pub-rescue.svg' alt="RESCUE-BENCH cover" loading="lazy"></div></div>
+<div class='paper-box paper-box--figure'><div class='paper-box-image'><div><a href='/images/pub-rescue.png' target='_blank' rel='noopener' title='Click to view full-size figure'><img src='/images/pub-rescue.png' alt="RESCUE-BENCH framework figure" loading='lazy'></a></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="publication-venue">IJCNLP-AACL 2026</div>
 
@@ -122,7 +122,7 @@ Congqing He, Haichuan Hu, Yanli Li, **Hao Zhang**, Quanjun Zhang
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='/images/pub-soleval.svg' alt="SolEval cover" loading="lazy"></div></div>
+<div class='paper-box paper-box--figure'><div class='paper-box-image'><div><a href='/images/pub-soleval.png' target='_blank' rel='noopener' title='Click to view full-size figure'><img src='/images/pub-soleval.png' alt="SolEval framework figure" loading='lazy'></a></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="publication-venue">EMNLP 2025</div>
 
@@ -134,7 +134,7 @@ Zhiyuan Peng, Xin Yin, Rui Qian, Peiqin Lin, YongKang Liu, **Hao Zhang**, Chenha
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='/images/pub-classroom.svg' alt="Classroom behavior recognition cover" loading="lazy"></div></div>
+<div class='paper-box paper-box--figure'><div class='paper-box-image'><div><a href='/images/pub-classroom.png' target='_blank' rel='noopener' title='Click to view full-size figure'><img src='/images/pub-classroom.png' alt="Classroom behavior recognition framework figure" loading='lazy'></a></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="publication-venue">CMC 2025</div>
 
@@ -170,7 +170,7 @@ Osamah Mohammed Alyasiri, Yu-N Cheah, **Hao Zhang**, Omar Mustafa Al-Janabi, Amm
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='/images/pub-absq-survey.svg' alt="ABSA survey cover" loading="lazy"></div></div>
+<div class='paper-box paper-box--figure'><div class='paper-box-image'><div><a href='/images/pub-absa-survey.png' target='_blank' rel='noopener' title='Click to view full-size figure'><img src='/images/pub-absa-survey.png' alt="ABSA survey framework figure" loading='lazy'></a></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="publication-venue">AI Review 2024</div>
 
@@ -182,7 +182,7 @@ Osamah Mohammed Alyasiri, Yu-N Cheah, **Hao Zhang**, Omar Mustafa Al-Janabi, Amm
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='/images/pub-multimodal.svg' alt="Multimodal sentiment classification cover" loading="lazy"></div></div>
+<div class='paper-box paper-box--figure'><div class='paper-box-image'><div><a href='/images/pub-multimodal.png' target='_blank' rel='noopener' title='Click to view full-size figure'><img src='/images/pub-multimodal.png' alt="Multimodal sentiment classification framework figure" loading='lazy'></a></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="publication-venue">CMC 2023</div>
 

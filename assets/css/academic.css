@@ -204,3 +204,10 @@ body.academic-home { color: var(--ink); background: #fff; line-height: 1.7; }
 .paper-box--project .paper-box-image img { height: auto; padding: 0; background: #fff; border-color: #dbe6f2; }
 .paper-box--project .paper-box-image a { display: block; }
 .paper-box--project .paper-box-text p:first-of-type a { font-size: 15px; }
+
+/* Paper cards whose cover is a framework figure extracted from the paper: wider thumbnail, click to open full size. */
+.paper-box--figure { grid-template-columns: 300px minmax(0,1fr); gap: 24px; align-items: center; }
+.paper-box--figure .paper-box-image a { display: block; }
+.paper-box--figure .paper-box-image img { height: auto; max-height: 215px; padding: 5px; background: #fff; border-color: #e3e8ee; cursor: zoom-in; }
+@media (max-width: 1020px) { .paper-box--figure { grid-template-columns: 220px minmax(0,1fr); gap: 18px; } }
+@media (max-width: 767px) { .paper-box--figure .paper-box-image img { height: auto; max-height: none; } }
