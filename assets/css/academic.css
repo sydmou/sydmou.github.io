@@ -168,6 +168,12 @@ html[lang="zh-CN"] .ed-hero-tagline { letter-spacing: .03em; }
 .back-to-top a:hover { color: var(--accent); }
 
 /* ------------------------------ Responsive ------------------------------ */
+/* Let the 12-item nav scroll before it can collide with the language switch. */
+@media (max-width: 1120px) {
+  .ed-nav-list { overflow-x: auto; scrollbar-width: none; }
+  .ed-nav-list::-webkit-scrollbar { display: none; }
+}
+
 @media (max-width: 1020px) {
   #main { padding: 0 20px; }
   .page__content { grid-template-columns: 170px minmax(0,1fr); column-gap: 36px; }
@@ -226,7 +232,7 @@ html[lang="zh-CN"] .ed-hero-tagline { letter-spacing: .03em; }
 
 /* --------------------------------- Photos -------------------------------- */
 .page__content > p.photos-lead { grid-column: 2; margin: -6px 0 22px; font-family: var(--sans); font-size: 12.5px; line-height: 1.7; color: var(--muted); }
-.page__content > article.photo-theme { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 46px; align-items: start; margin-top: 16px; }
+.page__content > article.photo-theme { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 46px; align-items: start; margin-top: 26px; }
 .photo-cover { display: block; width: 100%; margin: 0; min-width: 0; }
 .photo-plate { display: block; position: relative; width: 100%; overflow: hidden; aspect-ratio: 16 / 10; background: #14100f; }
 .photo-plate-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.01); filter: saturate(.95) contrast(1.03); }
