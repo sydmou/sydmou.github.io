@@ -74,6 +74,10 @@
       "proj.1.tag": "AI 模拟 · 多智能体 · LLM 智能体",
       "proj.1.body": "EMOTOWN（情绪小镇）是一个基于小镇场景的多智能体模拟平台，用于研究情绪如何在由大语言模型驱动的 AI 智能体群体中传播。每个智能体都带有一套人格画像——MBTI 类型，加上 OCEAN 大五人格（开放性、尽责性、外向性、宜人性、神经质）特质向量——它决定了智能体表达情绪的强度，以及被他人情绪感染的敏感度。在「统一初始化」设置中，所有智能体从完全相同的情绪状态出发，因此后续的情绪分化可以完全归因于互动引发的传染与共情；「定向投放」则将某种情绪注入单个智能体，追踪它在整个小镇中的扩散路径。",
       "proj.1.bg": "这正是我 AI 模拟背景的延伸。我的核心研究是从文本中抽取细粒度情感——基于方面的情感分析（ABSA）、方面–类别–观点–情感四元组抽取（ACOSQE）与情感四元组预测。EMOTOWN 把同一个问题向上推进了一层：从「一段文本携带什么情绪」到「情绪如何在智能体之间流动，这又揭示了怎样的社会动态与机器情感智能」。平台融合了基于智能体的模拟、情感计算与大语言模型驱动的对话，一端连接我的情感分析研究，另一端连接 X.Lab 的具身智能体工作——真实空间里的机器人与服务智能体同样需要社会感知能力。",
+      "proj.2.tag": "AI × 非遗 · 人形机器人 · 角色设计",
+      "proj.2.title": "「了不起的少年」AI + 非遗 NPC 机器人角色设计",
+      "proj.2.body": "「了不起的少年」（第一季 NPC 机器人非遗创意设计大赛）是全球首个「AI+非遗」青少年科创艺术大赛，由智元机器人（AgiBot）与芒果 TV 联合主办。赛题是为智元灵犀 X2 人形机器人设计一个游乐场场景下的 NPC 角色：围绕机器人本体制作融合非遗元素的可穿戴外壳，并设定角色的语言、动作以及与游客的互动方式。我们的参赛作品已通过海选，目前正在参加月赛；线下决赛将于 2027 年 1 月在湖南广电（芒果 TV）举行。",
+      "proj.2.bg": "这个项目正落在 X.Lab 的工作交叉点上：人形与四足机器人、自然语言交互、动作与角色设计，以及在真实物理空间里行动的 LLM 智能体。把一台人形机器人做成 NPC，提出的正是我们每天面对的问题——机器人如何倾听、回答、行动并始终「不出戏」——只不过这一次，它身上是取自非遗的造型，还带着一个观众可以走进去的故事。",
       "sec.projects": "项目",
       "sec.services": "学术服务",
 
@@ -173,6 +177,10 @@
       "proj.1.tag": "KI-Simulation · Multi-Agent · LLM-Agenten",
       "proj.1.body": "EMOTOWN ist eine Multi-Agenten-Simulationsplattform in einer Kleinstadt-Umgebung, mit der untersucht wird, wie sich Emotionen innerhalb einer Population von LLM-gesteuerten Agenten ausbreiten. Jeder Agent besitzt ein Persönlichkeitsprofil — einen MBTI-Typ sowie einen Big-Five-(OCEAN-)Vektor aus Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit und Neurotizismus — das bestimmt, wie stark er Emotionen ausdrückt und wie empfänglich er für die Emotionen anderer ist. Im Setting der uniformen Initialisierung starten alle Agenten mit identischem emotionalem Zustand, sodass jede Abweichung allein auf interaktionsbedingte Ansteckung und Empathie zurückgeht; beim Directional Seeding wird eine Emotion gezielt bei einem einzelnen Agenten injiziert und ihre Ausbreitung durch die Stadt verfolgt.",
       "proj.1.bg": "Hier kommt mein Hintergrund in KI-Simulation ins Spiel. Meine Kernforschung extrahiert feingranulare Affekte aus Text — Aspect-Based Sentiment Analysis (ABSA), Aspect-Category-Opinion-Sentiment Quadruple Extraction (ACOSQE) und Aspect Sentiment Quad Prediction. EMOTOWN hebt dieselbe Frage eine Ebene höher: von „welche Emotion trägt ein Text?“ zu „wie wandern Emotionen zwischen Agenten, und was verrät das über soziale Dynamik und emotionale Intelligenz von Maschinen?“ Die Plattform verbindet agentenbasierte Simulation, Affective Computing und LLM-gesteuerten Dialog — und schlägt die Brücke von meiner Sentimentanalyse-Forschung zur Arbeit mit verkörperten Agenten im X.Lab, wo sozial wahrnehmungsfähige Agenten denselben physischen Raum mit Menschen teilen.",
+      "proj.2.tag": "KI × immaterielles Kulturerbe · Humanoide Robotik · Charakterdesign",
+      "proj.2.title": "Amazing Youth — KI + immaterielles Kulturerbe: NPC-Roboterdesign",
+      "proj.2.body": "„Amazing Youth“ ist der weltweit erste Wettbewerb für junge Talente an der Schnittstelle von KI und immateriellem Kulturerbe (AI + ICH) in Technik und Kunst, gemeinsam veranstaltet von AgiBot und Mango TV. Die Aufgabe: ein NPC-Charakter für den Humanoiden Lingxi X2 von AgiBot in einem Freizeitpark-Szenario — eine tragbare, von immateriellem Kulturerbe inspirierte Hülle um den Roboterkörper, dazu Sprache, Bewegungen und Interaktionen mit Besuchern. Unser Beitrag hat die Vorrunde bestanden und tritt nun im Monatswettbewerb an; das Finale vor Ort findet im Januar 2027 bei Hunan Broadcasting (Mango TV) statt.",
+      "proj.2.bg": "Das Projekt liegt genau dort, wo das X.Lab arbeitet: humanoide und vierbeinige Roboter, Sprachinteraktion, Bewegungs- und Charakterdesign sowie LLM-gesteuerte Agenten, die sich in einem gemeinsamen physischen Raum behaupten müssen. Einen Humanoiden zum NPC zu machen, wirft genau die Fragen auf, mit denen wir täglich umgehen — wie der Roboter zuhört, antwortet, sich bewegt und in seiner Rolle bleibt — nur trägt er diesmal ein Kostüm aus dem immateriellen Kulturerbe und eine Geschichte, in die Besucher eintauchen können.",
       "sec.projects": "Projekte",
 
       "sec.services": "Akademische Dienste",

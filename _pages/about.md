@@ -237,7 +237,7 @@ Jieyu An, Wan Mohd Nazmee Wan Zainon, **Zhang Hao**
 
 <hr class="ed-rule">
 
-<div class="publication-heading"><h2 class="section-title" id="-projects"><span data-i18n="sec.projects">Projects</span></h2><a href="https://tbxwlkfa.manus.space/" target="_blank" rel="noopener"><span data-i18n="proj.1.link">Live platform</span> <span aria-hidden="true">↗</span></a></div>
+<div class="publication-heading"><h2 class="section-title" id="-projects"><span data-i18n="sec.projects">Projects</span></h2></div>
 
 <div class='paper-box paper-box--project'>
 <div class='paper-box-image'><div><a href="https://tbxwlkfa.manus.space/" target="_blank" rel="noopener"><img src='/images/emotown.png' alt="EMOTOWN — town-based multi-agent simulation of emotional contagion among LLM agents" loading="lazy"></a></div></div>
@@ -249,6 +249,19 @@ Jieyu An, Wan Mohd Nazmee Wan Zainon, **Zhang Hao**
 <span data-i18n="proj.1.body">EMOTOWN is a town-based multi-agent simulation platform for studying how emotions propagate through a population of LLM-driven agents. Every agent carries a personality profile — an MBTI type plus a Big Five (OCEAN) trait vector over openness, conscientiousness, extraversion, agreeableness and neuroticism — which governs how strongly it expresses emotion and how susceptible it is to others. In the uniform-initialisation setting all agents start from an identical emotional state, so any divergence is attributable purely to interaction-driven contagion and empathy; directional seeding instead injects an emotion at a single agent and traces how it spreads across the town.</span>
 
 <span data-i18n="proj.1.bg">This is where my AI-simulation background comes in. My core research extracts fine-grained affect from text — aspect-based sentiment analysis (ABSA), aspect-category-opinion-sentiment quadruple extraction (ACOSQE) and aspect sentiment quad prediction. EMOTOWN moves the same question up one level: from *what emotion does a piece of text carry?* to *how do emotions travel between agents, and what does that reveal about social dynamics and machine emotional intelligence?* The platform combines agent-based simulation, affective computing and LLM-driven dialogue, and it bridges my sentiment-analysis research with the embodied-agent work at X.Lab, where socially aware agents have to share physical space with people.</span>
+</div>
+</div>
+
+<div class='paper-box paper-box--project'>
+<div class='paper-box-image'><div><a href="https://www.aki.com.cn/lbqdsn/" target="_blank" rel="noopener"><img src='/images/proj-amazing-youth.jpg' alt="Amazing Youth — AI + intangible cultural heritage NPC robot design for the AgiBot Lingxi X2 humanoid" loading="lazy"></a></div></div>
+<div class='paper-box-text' markdown="1">
+<div class="publication-venue" data-i18n="proj.2.tag">AI × Intangible Heritage · Humanoid Robotics · Character Design</div>
+
+<p><a href="https://www.aki.com.cn/lbqdsn/" target="_blank" rel="noopener" data-i18n="proj.2.title">Amazing Youth — AI + Intangible Cultural Heritage NPC Robot Design</a></p>
+
+<span data-i18n="proj.2.body">Amazing Youth is the world's first AI + intangible cultural heritage (AI + ICH) youth science, technology and art competition, co-hosted by AgiBot and Mango TV. The brief is to design an NPC character for AgiBot's Lingxi X2 humanoid robot in an amusement-park scenario: a wearable, heritage-inspired shell built around the robot's body, together with the character's voice, movements and interactions with visitors. Our entry cleared the preliminary round and is now competing in the monthly contest; the on-site final takes place at Hunan Broadcasting (Mango TV) in January 2027.</span>
+
+<span data-i18n="proj.2.bg">The project sits right where X.Lab works: humanoid and quadruped robots, natural-language interaction, motion and character design, and LLM-driven agents that have to hold their own in a shared physical space. Turning a humanoid into an NPC raises the very questions we deal with day to day — how the robot listens, answers, moves and stays in character — only this time it wears a costume drawn from intangible cultural heritage, and carries a story visitors can walk into.</span>
 </div>
 </div>
 
