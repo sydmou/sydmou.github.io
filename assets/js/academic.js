@@ -17,13 +17,6 @@ document.addEventListener('click', event => {
   target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
 }, true);
 
-// Close the editorial course dropdown when clicking elsewhere.
-document.addEventListener('click', event => {
-  document.querySelectorAll('details.ed-course[open]').forEach(details => {
-    if (!details.contains(event.target)) details.open = false;
-  });
-});
-
 // Visitor analytics: a hidden same-origin frame on the cloud app records the visit
 // (the GitHub Pages origin itself cannot call the cloud API directly).
 (function () {
