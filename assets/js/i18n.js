@@ -38,6 +38,8 @@
       "nav.course.spd": "智能产品设计",
       "nav.course.ssd": "智能服务设计",
       "nav.home.projects": "项目",
+      "nav.home.work": "与我合作",
+      "nav.home.ask": "问我",
       "hero.eyebrow": "张昊 · 个人学术主页",
       "hero.title": "张昊",
       "hero.tagline": "应用人工智能 · 大语言模型 · AI 智能体<br>机器人 · 情感分析 · AI 模拟",
@@ -46,6 +48,9 @@
       "hero.newsall": "全部动态 →",
       "hero.teaching": "授课",
       "sec.about": "关于我",
+      "sec.work": "与我合作",
+      "sec.ask": "问我",
+      "inbox.open": "在新标签页打开 ↗",
 
       "side.desc": "研究领域：NLP、大语言模型、强化学习、AI 智能体、情感分析与 AI 模拟",
       "side.bio": "研究员，XU Exponential University of Applied Sciences GmbH",
@@ -123,15 +128,17 @@
       "nav.home.home": "Startseite",
       "nav.home.about": "Über mich",
       "nav.home.educations": "Ausbildung",
-      "nav.home.experience": "Berufserfahrung",
+      "nav.home.experience": "Erfahrung",
       "nav.home.news": "Aktuelles",
       "nav.home.publications": "Publikationen",
       "nav.home.honors": "Auszeichnungen",
-      "nav.home.services": "Akademische Dienste",
+      "nav.home.services": "Dienste",
       "nav.course": "Lehre",
       "nav.course.spd": "Smart Product Design",
       "nav.course.ssd": "Smart Service Design",
       "nav.home.projects": "Projekte",
+      "nav.home.work": "Kooperation",
+      "nav.home.ask": "Frag mich",
       "hero.eyebrow": "Hao Zhang · Akademische Homepage",
       "hero.title": "Hao Zhang",
       "hero.tagline": "Angewandte KI · LLMs · KI-Agenten<br>Robotik · Sentimentanalyse · KI-Simulation",
@@ -140,6 +147,9 @@
       "hero.newsall": "Alle News →",
       "hero.teaching": "Lehre",
       "sec.about": "Über mich",
+      "sec.work": "Zusammenarbeit",
+      "sec.ask": "Frag mich",
+      "inbox.open": "In neuem Tab öffnen ↗",
 
       "side.desc": "Forschung: NLP, LLM, RL, KI-Agenten, Sentimentanalyse und KI-Simulation",
       "side.bio": "Forscher, XU Exponential University of Applied Sciences GmbH",
@@ -240,6 +250,13 @@
       if (rec.el.innerHTML !== html) rec.el.innerHTML = html;
     }
     document.documentElement.setAttribute("lang", HTML_LANG[lang] || "en");
+
+    var frames = document.querySelectorAll("iframe.inbox-frame");
+    for (var k = 0; k < frames.length; k++) {
+      try {
+        frames[k].contentWindow.postMessage({ type: "inbox:lang", lang: lang }, "https://sydmou-inbox.app.workbuddy.host");
+      } catch (e) { /* the frame posts inbox:ready when it has loaded */ }
+    }
 
     var buttons = document.querySelectorAll(".lang-btn");
     for (var j = 0; j < buttons.length; j++) {

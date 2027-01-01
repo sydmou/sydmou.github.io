@@ -23,3 +23,33 @@ document.addEventListener('click', event => {
     if (!details.contains(event.target)) details.open = false;
   });
 });
+
+// Homepage inbox embeds: keep iframe height and language in sync with the page.
+(function () {
+  var INBOX_ORIGIN = 'https://sydmou-inbox.app.workbuddy.host';
+  function frameFor(source) {
+    var frames = document.querySelectorAll('iframe.inbox-frame');
+    for (var i = 0; i < frames.length; i++) {
+      if (frames[i].contentWindow === source) return frames[i];
+    }
+    return null;
+  }
+  function currentLang() {
+    var lang = (document.documentElement.lang || 'en').toLowerCase();
+    return lang.indexOf('zh') === 0 ? 'zh' : lang.indexOf('de') === 0 ? 'de' : 'en';
+  }
+  window.addEventListener('message', function (event) {
+    if (event.origin !== INBOX_ORIGIN) return;
+    var data = event.data || {};
+    var frame = frameFor(event.source);
+    if (!frame) return;
+    if (data.type === 'inbox:height') {
+      var height = Number(data.height);
+      if (!isFinite(height)) return;
+      frame.style.height = Math.max(80, Math.min(2400, Math.ceil(height))) + 'px';
+    } else if (data.type === 'inbox:ready') {
+      event.source.postMessage({ type: 'inbox:lang', lang: currentLang() }, INBOX_ORIGIN);
+      event.source.postMessage({ type: 'inbox:height-request' }, INBOX_ORIGIN);
+    }
+  });
+})();

@@ -252,6 +252,30 @@ Jieyu An, Wan Mohd Nazmee Wan Zainon, **Zhang Hao**
 </div>
 </div>
 
+<div class="anchor" id="work-with-me"></div>
+
+<hr class="ed-rule">
+
+<h2 class="section-title" id="-work-with-me"><span data-i18n="sec.work">Work with me</span></h2>
+
+<div class="inbox-wrap">
+<iframe class="inbox-frame" src="https://sydmou-inbox.app.workbuddy.host/embed.html?form=collab&amp;lang=en&amp;sharecode=PJ4LH7NOW7" title="Work with me — collaboration enquiry form" loading="lazy" height="430"></iframe>
+</div>
+
+<p class="inbox-open"><a href="https://sydmou-inbox.app.workbuddy.host/embed.html?form=collab&amp;sharecode=PJ4LH7NOW7" target="_blank" rel="noopener"><span data-i18n="inbox.open">Open in a new tab ↗</span></a></p>
+
+<div class="anchor" id="ask-me"></div>
+
+<hr class="ed-rule">
+
+<h2 class="section-title" id="-ask-me"><span data-i18n="sec.ask">Ask me</span></h2>
+
+<div class="inbox-wrap">
+<iframe class="inbox-frame" src="https://sydmou-inbox.app.workbuddy.host/embed.html?form=ask&amp;lang=en&amp;sharecode=PJ4LH7NOW7" title="Ask me a question" loading="lazy" height="200"></iframe>
+</div>
+
+<p class="inbox-open"><a href="https://sydmou-inbox.app.workbuddy.host/embed.html?form=ask&amp;sharecode=PJ4LH7NOW7" target="_blank" rel="noopener"><span data-i18n="inbox.open">Open in a new tab ↗</span></a></p>
+
 <div class="anchor" id="honors-and-awards"></div>
 
 <hr class="ed-rule">
