@@ -265,6 +265,27 @@ Jieyu An, Wan Mohd Nazmee Wan Zainon, **Zhang Hao**
 </div>
 </div>
 
+<div class="anchor" id="photos"></div>
+
+<hr class="ed-rule">
+
+<h2 class="section-title" id="-photos"><span data-i18n="sec.photos">Photos</span></h2>
+
+<p class="photos-lead" data-i18n="photos.lead">Moments around the work — a photo journal kept by theme.</p>
+
+<article class="photo-theme">
+<figure class="photo-cover">
+<div class="photo-plate"><img class="photo-plate-img" src="/images/photos/usm64-cover.jpg" alt="Graduates in purple convocation gowns filling the hall at Universiti Sains Malaysia's 64th Convocation in Penang" loading="lazy"><div class="photo-plate-text"><p class="pp-top"><span>Universiti Sains Malaysia</span><span class="pp-no">Nº 01</span></p><p class="pp-mid"><span class="pp-word">PhD</span><span class="pp-sub" data-i18n="photo.usm.sub">Graduation</span></p><p class="pp-bot"><span data-i18n="photo.usm.event">64th Convocation</span><span>Penang · 2026</span></p></div></div>
+<figcaption class="photo-credit" data-i18n="photo.usm.credit">Cover: USM's 64th Convocation announcement photo. Credit: MPRC, Universiti Sains Malaysia.</figcaption>
+</figure>
+<div class="photo-copy">
+<p class="photo-kicker"><span class="photo-no">01</span><span data-i18n="photo.usm.kicker">PhD Graduation</span></p>
+<h3 class="photo-title" data-i18n="photo.usm.title">PhD Graduation — Universiti Sains Malaysia</h3>
+<p class="photo-dek" data-i18n="photo.usm.dek">Five years after I began the PhD, I went back to Penang for USM's 64th Convocation, where the degree was conferred — eight days, fourteen sessions and more than 9,000 graduates, and one of them mine. A place to keep the days around it: the hall, the gown, and the people who made the years bearable.</p>
+<p class="photo-meta" data-i18n="photo.usm.meta">Penang, Malaysia · 24 Nov – 1 Dec 2026 · Dewan Tuanku Syed Putra</p>
+</div>
+</article>
+
 <div class="anchor" id="work-with-me"></div>
 
 <hr class="ed-rule">
