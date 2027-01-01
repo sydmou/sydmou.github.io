@@ -15,7 +15,7 @@ redirect_from:
 <p class="ed-eyebrow"><span data-i18n="hero.eyebrow">Hao Zhang · Academic Homepage</span></p>
 <h1 class="ed-hero-title"><span data-i18n="hero.title">Hao Zhang</span></h1>
 <p class="ed-hero-tagline" data-i18n="hero.tagline">Applied AI · LLMs · AI Agents<br>Robotics · Sentiment Analysis · AI Simulation</p>
-<p class="ed-hero-role" data-i18n="hero.role">Visiting Researcher &amp; Head of X.Lab · XU Exponential University of Applied Sciences</p>
+<p class="ed-hero-role" data-i18n="hero.role">Head of X.Lab · XU Exponential University of Applied Sciences</p>
 <ul class="ed-hero-links">
 <li><a href="mailto:zhanghaousm@gmail.com">Email</a></li>
 <li><a href="https://scholar.google.com/citations?user=crmoLvMAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
@@ -273,18 +273,17 @@ Jieyu An, Wan Mohd Nazmee Wan Zainon, **Zhang Hao**
 
 <p class="photos-lead" data-i18n="photos.lead">Moments around the work — a photo journal kept by theme.</p>
 
-<article class="photo-theme">
-<figure class="photo-cover">
-<div class="photo-plate"><img class="photo-plate-img" src="/images/photos/usm64-cover.jpg" alt="Graduates in purple convocation gowns filling the hall at Universiti Sains Malaysia's 64th Convocation in Penang" loading="lazy"><div class="photo-plate-text"><p class="pp-top"><span>Universiti Sains Malaysia</span><span class="pp-no">Nº 01</span></p><p class="pp-mid"><span class="pp-word">PhD</span><span class="pp-sub" data-i18n="photo.usm.sub">Graduation</span></p><p class="pp-bot"><span data-i18n="photo.usm.event">64th Convocation</span><span>Penang · 2026</span></p></div></div>
-<figcaption class="photo-credit" data-i18n="photo.usm.credit">Cover: USM's 64th Convocation announcement photo. Credit: MPRC, Universiti Sains Malaysia.</figcaption>
-</figure>
+<div class="album-strip">
+<a href="/images/photos/usm64-cover.jpg" target="_blank" rel="noopener"><img src="/images/photos/usm64-cover.jpg" alt="Graduates in purple convocation gowns filling the hall at Universiti Sains Malaysia's 64th Convocation in Penang" loading="lazy"><span data-i18n="photo.usm.card">2026 · PhD Graduation</span></a>
+</div>
+
 <div class="photo-copy">
 <p class="photo-kicker"><span class="photo-no">01</span><span data-i18n="photo.usm.kicker">PhD Graduation</span></p>
 <h3 class="photo-title" data-i18n="photo.usm.title">PhD Graduation — Universiti Sains Malaysia</h3>
 <p class="photo-dek" data-i18n="photo.usm.dek">Five years after I began the PhD, I went back to Penang for USM's 64th Convocation, where the degree was conferred — eight days, fourteen sessions and more than 9,000 graduates, and one of them mine. A place to keep the days around it: the hall, the gown, and the people who made the years bearable.</p>
 <p class="photo-meta" data-i18n="photo.usm.meta">Penang, Malaysia · 24 Nov – 1 Dec 2026 · Dewan Tuanku Syed Putra</p>
+<p class="photo-credit" data-i18n="photo.usm.credit">Cover: USM's 64th Convocation announcement photo. Credit: MPRC, Universiti Sains Malaysia.</p>
 </div>
-</article>
 
 <div class="anchor" id="work-with-me"></div>
 

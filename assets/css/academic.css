@@ -28,11 +28,11 @@ body.academic-home { background: #fff; color: var(--ink); font-family: var(--ser
 .masthead__menu { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 62px; }
 
 .ed-nav { flex: 1 1 auto; min-width: 0; }
-.ed-nav-list { display: flex; flex-wrap: nowrap; align-items: center; gap: 0 11px; margin: 0; padding: 0; list-style: none; font-family: var(--sans); }
-html[lang="de"] .ed-nav-list { gap: 0 10px; }
-html[lang="de"] .ed-nav-list > li > a, html[lang="de"] .ed-course > summary { font-size: 11px; }
+.ed-nav-list { display: flex; flex-wrap: nowrap; align-items: center; gap: 0 24px; margin: 0; padding: 0; list-style: none; font-family: var(--sans); }
+html[lang="de"] .ed-nav-list { gap: 0 16px; }
+html[lang="de"] .ed-nav-list > li > a, html[lang="de"] .ed-course > summary { font-size: 11.5px; }
 .ed-nav-list > li { position: relative; }
-.ed-nav-list > li > a, .ed-course > summary { display: inline-flex; align-items: baseline; gap: 6px; padding: 20px 0; font-size: 12px; letter-spacing: .01em; color: var(--ink); cursor: pointer; white-space: nowrap; list-style: none; }
+.ed-nav-list > li > a, .ed-course > summary { display: inline-flex; align-items: baseline; gap: 6px; padding: 20px 0; font-size: 12.5px; letter-spacing: .01em; color: var(--ink); cursor: pointer; white-space: nowrap; list-style: none; }
 .ed-nav-list > li > a:hover, .ed-course > summary:hover, .ed-course[open] > summary { color: var(--accent); }
 .ed-num { font-family: var(--serif); font-size: 11px; letter-spacing: .02em; color: var(--accent); font-variant-numeric: tabular-nums; }
 .ed-caret { font-size: 9px; color: var(--muted); margin-left: 1px; }
@@ -232,21 +232,14 @@ html[lang="zh-CN"] .ed-hero-tagline { letter-spacing: .03em; }
 
 /* --------------------------------- Photos -------------------------------- */
 .page__content > p.photos-lead { grid-column: 2; margin: -6px 0 22px; font-family: var(--sans); font-size: 12.5px; line-height: 1.7; color: var(--muted); }
-.page__content > article.photo-theme { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 46px; align-items: start; margin-top: 26px; }
-.photo-cover { display: block; width: 100%; margin: 0; min-width: 0; }
-.photo-plate { display: block; position: relative; width: 100%; overflow: hidden; aspect-ratio: 16 / 10; background: #14100f; }
-.photo-plate-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.01); filter: saturate(.95) contrast(1.03); }
-.photo-plate::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(12,9,11,.54) 0%, rgba(12,9,11,.26) 34%, rgba(12,9,11,.5) 62%, rgba(12,9,11,.88) 100%); }
-.photo-plate-text { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; margin: 0; padding: 22px 26px 20px; color: #f7f2e9; }
-.page__content .photo-plate-text p { margin: 0; font-family: var(--sans); }
-.pp-top, .pp-bot { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; font-size: 10.5px; line-height: 1.5; letter-spacing: .16em; text-transform: uppercase; color: rgba(247,242,233,.82); }
-.pp-bot { justify-content: flex-start; gap: 4px 18px; padding-top: 12px; border-top: 1px solid rgba(247,242,233,.28); }
-.pp-no { color: #ff7a1a; }
-.pp-mid { display: flex; flex-direction: column; }
-.pp-word { font-family: var(--serif) !important; font-weight: 800; font-size: clamp(4rem, 7.4vw, 6.4rem); line-height: .92; letter-spacing: -0.03em; color: #fbf7ef; }
-.pp-sub { margin-top: 2px; font-family: var(--serif) !important; font-style: italic; font-size: clamp(1.25rem, 2vw, 1.7rem); letter-spacing: 0; text-transform: none; color: #ff7a1a; }
-.photo-credit { margin: 7px 0 0; font-family: var(--sans); font-size: 10px; line-height: 1.55; letter-spacing: .01em; color: var(--muted); }
-.photo-copy { min-width: 0; padding-top: 4px; }
+.page__content > .album-strip { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 18px 16px; margin: 4px 0 0; }
+.album-strip a { display: block; width: 168px; color: inherit; }
+.album-strip img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 3px; background: var(--wash); transition: filter .25s; }
+.album-strip a:hover img { filter: brightness(.9); }
+.album-strip span { display: block; margin-top: 8px; font-family: var(--sans); font-size: 12px; line-height: 1.45; letter-spacing: .01em; color: var(--ink-2); }
+.album-strip a:hover span { color: var(--accent); }
+.photo-credit { margin: 16px 0 0; font-family: var(--sans); font-size: 10px; line-height: 1.55; letter-spacing: .01em; color: var(--muted); }
+.page__content > .photo-copy { grid-column: 2; max-width: 680px; min-width: 0; margin-top: 30px; }
 .photo-kicker { display: flex; align-items: baseline; gap: 10px; margin: 0 0 14px; font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
 .photo-no { font-family: var(--serif); font-size: 13px; font-weight: 400; letter-spacing: .04em; }
 .page__content h3.photo-title { margin: 0 0 18px; font-family: var(--serif); font-size: clamp(1.55rem, 2.4vw, 2rem); font-weight: 700; line-height: 1.22; letter-spacing: -0.012em; color: var(--ink); }
@@ -264,17 +257,13 @@ html[lang="zh-CN"] .ed-hero-tagline { letter-spacing: .03em; }
 .photo-tile--quarter { grid-column: span 3; }
 
 @media (max-width: 1020px) {
-  .page__content > article.photo-theme { gap: 30px; }
+  .album-strip a { width: 150px; }
 }
 @media (max-width: 767px) {
   .page__content > p.photos-lead { margin: 0 0 16px; }
-  .page__content > article.photo-theme { display: block; margin-top: 0; }
-  .photo-cover { margin-bottom: 22px; }
-  .photo-plate-text { padding: 16px 18px 14px; }
-  .pp-word { font-size: clamp(3.2rem, 16vw, 4.6rem); }
-  .pp-top, .pp-bot { font-size: 9px; letter-spacing: .1em; gap: 4px 10px; }
-  .pp-top { flex-wrap: nowrap; white-space: nowrap; }
-  .pp-sub { font-size: 1.15rem; }
+  .page__content > .album-strip { gap: 14px 10px; }
+  .album-strip a { width: calc(33.33% - 7px); }
+  .page__content > .photo-copy { margin-top: 24px; }
   .page__content > .photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .photo-tile--wide, .photo-tile--half, .photo-tile--third, .photo-tile--quarter { grid-column: span 2; }
   .photo-tile--half { grid-column: span 1; }

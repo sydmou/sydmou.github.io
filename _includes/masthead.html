@@ -4,19 +4,36 @@
       {% if page.academic_home %}
       <nav id="primary-navigation" class="ed-nav" aria-label="Main navigation">
         <ol class="ed-nav-list">
-          {% assign home_group = site.data.navigation.main[0] %}
-          {% assign nav_idx = 0 %}
-          {% for link in home_group.links %}
-            {% unless link.primary %}
-              {% assign nav_idx = nav_idx | plus: 1 %}
-              <li><a href="{{ link.url | relative_url }}"><span class="ed-num" aria-hidden="true">{{ nav_idx | prepend: "0" | slice: -2, 2 }}</span><span data-i18n="{{ link.i18n }}">{{ link.title }}</span></a></li>
-            {% endunless %}
-          {% endfor %}
+          {% assign hl = site.data.navigation.main[0].links %}
           {% assign course_group = site.data.navigation.main[1] %}
-          <li class="ed-nav-course">
+          <li><a href="{{ hl[1].url | relative_url }}"><span class="ed-num" aria-hidden="true">01</span><span data-i18n="{{ hl[1].i18n }}">{{ hl[1].title }}</span></a></li>
+          <li><a href="{{ hl[2].url | relative_url }}"><span class="ed-num" aria-hidden="true">02</span><span data-i18n="{{ hl[2].i18n }}">{{ hl[2].title }}</span></a></li>
+          <li>
             <details class="ed-course">
-              <summary><span class="ed-num" aria-hidden="true">{{ nav_idx | plus: 1 | prepend: "0" | slice: -2, 2 }}</span><span data-i18n="{{ course_group.i18n }}">{{ course_group.title }}</span><span class="ed-caret" aria-hidden="true">▾</span></summary>
-              <ul class="ed-submenu" aria-label="{{ course_group.title }} links">
+              <summary><span class="ed-num" aria-hidden="true">03</span><span data-i18n="nav.group.research">Research</span><span class="ed-caret" aria-hidden="true">▾</span></summary>
+              <ul class="ed-submenu" aria-label="Research links">
+                <li><a href="{{ hl[3].url | relative_url }}"><span data-i18n="{{ hl[3].i18n }}">{{ hl[3].title }}</span></a></li>
+                <li><a href="{{ hl[4].url | relative_url }}"><span data-i18n="{{ hl[4].i18n }}">{{ hl[4].title }}</span></a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="{{ hl[5].url | relative_url }}"><span class="ed-num" aria-hidden="true">04</span><span data-i18n="{{ hl[5].i18n }}">{{ hl[5].title }}</span></a></li>
+          <li>
+            <details class="ed-course">
+              <summary><span class="ed-num" aria-hidden="true">05</span><span data-i18n="nav.group.connect">Connect</span><span class="ed-caret" aria-hidden="true">▾</span></summary>
+              <ul class="ed-submenu" aria-label="Connect links">
+                <li><a href="{{ hl[6].url | relative_url }}"><span data-i18n="{{ hl[6].i18n }}">{{ hl[6].title }}</span></a></li>
+                <li><a href="{{ hl[7].url | relative_url }}"><span data-i18n="{{ hl[7].i18n }}">{{ hl[7].title }}</span></a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details class="ed-course">
+              <summary><span class="ed-num" aria-hidden="true">06</span><span data-i18n="nav.group.more">More</span><span class="ed-caret" aria-hidden="true">▾</span></summary>
+              <ul class="ed-submenu" aria-label="More links">
+                {% for link in hl %}{% if forloop.index0 >= 8 %}
+                <li><a href="{{ link.url | relative_url }}"><span data-i18n="{{ link.i18n }}">{{ link.title }}</span></a></li>
+                {% endif %}{% endfor %}
                 {% for link in course_group.links %}
                 <li><a href="{{ link.url | relative_url }}"><span data-i18n="{{ link.i18n }}">{{ link.title }}</span></a></li>
                 {% endfor %}
