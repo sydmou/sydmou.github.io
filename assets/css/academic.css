@@ -219,3 +219,7 @@ html[lang="zh-CN"] .ed-hero-tagline { letter-spacing: .03em; }
 .page__content > p.inbox-open { margin: 12px 0 0; font-family: var(--sans); font-size: 11px; line-height: 1.6; letter-spacing: .03em; }
 .page__content > p.inbox-open a { color: var(--muted); border-bottom: 1px solid var(--rule); padding-bottom: 1px; }
 .page__content > p.inbox-open a:hover { color: var(--accent); border-color: var(--accent); }
+
+
+/* Hidden iframe that reports the visit to the cloud analytics endpoint. */
+.visit-ping { position: fixed; left: -9999px; top: -9999px; width: 1px; height: 1px; border: 0; opacity: 0; pointer-events: none; }
