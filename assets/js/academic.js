@@ -16,3 +16,10 @@ document.addEventListener('click', event => {
   history.pushState(null, '', url.hash);
   target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
 }, true);
+
+// Close the editorial course dropdown when clicking elsewhere.
+document.addEventListener('click', event => {
+  document.querySelectorAll('details.ed-course[open]').forEach(details => {
+    if (!details.contains(event.target)) details.open = false;
+  });
+});

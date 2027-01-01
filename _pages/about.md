@@ -10,8 +10,37 @@ redirect_from:
 ---
 <div class="anchor" id="about-me"></div>
 
-<div class="about-intro" markdown="1">
-<div class="research-topics" aria-label="Research interests"><span>NLP</span><span>Large Language Models</span><span>Reinforcement Learning</span><span>AI Agents</span><span>Robotics</span><span>Sentiment Analysis</span><span>AI Simulation</span></div>
+<header class="ed-hero">
+<div class="ed-hero-main">
+<p class="ed-eyebrow"><span data-i18n="hero.eyebrow">Hao Zhang · Academic Homepage</span></p>
+<h1 class="ed-hero-title"><span data-i18n="hero.title">Hao Zhang</span></h1>
+<p class="ed-hero-tagline" data-i18n="hero.tagline">Applied AI · LLMs · AI Agents<br>Robotics · Sentiment Analysis · AI Simulation</p>
+<p class="ed-hero-role" data-i18n="hero.role">Visiting Researcher &amp; Head of X.Lab · XU Exponential University of Applied Sciences</p>
+<ul class="ed-hero-links">
+<li><a href="mailto:zhanghaousm@gmail.com">Email</a></li>
+<li><a href="https://scholar.google.com/citations?user=crmoLvMAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+<li><a href="https://github.com/sydmou" target="_blank" rel="noopener">GitHub</a></li>
+<li><a href="https://orcid.org/0000-0002-1968-1788" target="_blank" rel="noopener">ORCID</a></li>
+</ul>
+<p class="ed-hero-teach"><span class="ed-teach-label" data-i18n="hero.teaching">Teaching</span><a href="https://xu-university.com/" target="_blank" rel="noopener"><span data-i18n="side.course.spd">Smart Product Design</span></a><span class="sep" aria-hidden="true">·</span><a href="https://xu-university.com/" target="_blank" rel="noopener"><span data-i18n="side.course.ssd">Smart Service Design</span></a></p>
+</div>
+<div class="ed-hero-photo"><img src="/images/avatar.jpg" alt="Hao Zhang" width="640" height="640"></div>
+<aside class="ed-hero-news" aria-label="Latest news">
+<p class="ed-news-head"><span data-i18n="hero.news">Latest News</span><a class="ed-news-more" href="#-news"><span data-i18n="hero.newsall">All news →</span></a></p>
+<ol class="ed-news-list">
+<li><a href="#-news"><span class="ed-date" data-i18n="news.1.date">Dec 2026.</span><span class="ed-news-body" data-i18n="news.1.body">Our paper, <em>RESCUE-BENCH: Towards Relation-Aware Multi-Party Emotional Support Conversation Systems</em>, was published in the <em>Findings of IJCNLP-AACL 2026</em> (pp. 1475–1518).</span></a></li>
+<li><a href="#-news"><span class="ed-date" data-i18n="news.2.date">Nov 2026.</span><span class="ed-news-body" data-i18n="news.2.body">Our paper, <em>When Popularity Skews Contrastive Learning: Popularity-Debiased Contrastive Collaborative Filtering via Gradient Recalibration</em>, was accepted by the <em>33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2027)</em>.</span></a></li>
+<li><a href="#-news"><span class="ed-date" data-i18n="news.3.date">Jun 2026.</span><span class="ed-news-body" data-i18n="news.3.body"><strong>Key responsibilities at XU:</strong> Robotics Innovation, Applied Research &amp; Teaching — leading student hands-on training with industrial robot partners, the university procurement of quadruped and humanoid robots, and the integration of robotics into the Industry 4.0, Smart Product Design and Smart Service Design courses.</span></a></li>
+<li><a href="#-news"><span class="ed-date" data-i18n="news.4.date">May 2026.</span><span class="ed-news-body" data-i18n="news.4.body">I completed my Ph.D. in the School of Computer Science at Universiti Sains Malaysia.</span></a></li>
+</ol>
+</aside>
+</header>
+
+<hr class="ed-rule">
+
+<h2 class="section-title" id="-about"><span data-i18n="sec.about">About</span></h2>
+
+<div class="about-bio" markdown="1">
 
 <span data-i18n="bio.p1">I am currently a Visiting Researcher and Head of X.Lab at XU Exponential University of Applied Sciences, Germany. My work focuses on applied artificial intelligence, large language models (LLMs), AI agents, robotics, and enterprise AI solutions, with an emphasis on bridging academic research and industrial innovation. For academic collaboration, please contact me at [zhanghaousm@gmail.com](mailto:zhanghaousm@gmail.com).</span>
 
@@ -21,11 +50,15 @@ redirect_from:
 
 <span data-i18n="bio.p3">My research interests include natural language processing (NLP), large language models, sentiment analysis, information extraction, explainable AI, and trustworthy AI, with a focus on aspect-based sentiment analysis, quadruple extraction, and Chain-of-Thought reasoning. I have published 10+ papers in SCI journals and top AI conferences such as *Computer Science Review*, *Artificial Intelligence Review*, *EMNLP*, *ACL*, and *KDD*. More details can be found on my [Google Scholar](https://scholar.google.com/citations?user=crmoLvMAAAAJ).</span>
 
+<div class="research-topics" aria-label="Research interests"><span>NLP</span><span>Large Language Models</span><span>Reinforcement Learning</span><span>AI Agents</span><span>Robotics</span><span>Sentiment Analysis</span><span>AI Simulation</span></div>
+
 </div>
 
 <div class="anchor" id="educations"></div>
 
-<h2 class="section-title" id="-educations">📖 <span data-i18n="sec.educations">Educations</span></h2>
+<hr class="ed-rule">
+
+<h2 class="section-title" id="-educations"><span data-i18n="sec.educations">Educations</span></h2>
 
 <ul class="cv-list">
 <li><span class="entry-date" data-i18n="edu.1.date">Apr. 2021 - May. 2026</span><span class="entry-detail" data-i18n="edu.1.detail">Ph.D. in School of Computer Science, Universiti Sains Malaysia.</span></li>
@@ -35,7 +68,9 @@ redirect_from:
 
 <div class="anchor" id="experience"></div>
 
-<h2 class="section-title" id="-experience">💼 <span data-i18n="sec.experience">Experience</span></h2>
+<hr class="ed-rule">
+
+<h2 class="section-title" id="-experience"><span data-i18n="sec.experience">Experience</span></h2>
 
 <ul class="cv-list">
 <li><span class="entry-date" data-i18n="exp.1.date">Oct. 2025 - present</span><span class="entry-detail" data-i18n="exp.1.detail">Visiting Researcher, XU Exponential University of Applied Sciences GmbH, Potsdam, Germany.</span></li>
@@ -45,7 +80,9 @@ redirect_from:
 
 <div class="anchor" id="news"></div>
 
-<h2 class="section-title" id="-news">🔥 <span data-i18n="sec.news">News</span></h2>
+<hr class="ed-rule">
+
+<h2 class="section-title" id="-news"><span data-i18n="sec.news">News</span></h2>
 
 <div class="news-list" markdown="1">
 - <span class="entry-date" data-i18n="news.1.date">Dec 2026.</span><span class="entry-detail" data-i18n="news.1.body">Our paper, *RESCUE-BENCH: Towards Relation-Aware Multi-Party Emotional Support Conversation Systems*, was published in the *Findings of IJCNLP-AACL 2026* (pp. 1475–1518).</span>
@@ -60,7 +97,9 @@ redirect_from:
 
 <div class="anchor" id="publications"></div>
 
-<div class="publication-heading"><h2 class="section-title" id="-publications">📝 <span data-i18n="sec.publications">Publications</span></h2><a href="https://scholar.google.com/citations?user=crmoLvMAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a></div>
+<hr class="ed-rule">
+
+<div class="publication-heading"><h2 class="section-title" id="-publications"><span data-i18n="sec.publications">Publications</span></h2><a href="https://scholar.google.com/citations?user=crmoLvMAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a></div>
 
 <div class='paper-box'><div class='paper-box-image'><div><a href='/images/pub-kdd27.svg' target='_blank' rel='noopener' title='Click to view full-size figure'><img src='/images/pub-kdd27.svg' alt="KDD 2027 cover" loading='lazy'></a></div></div>
 <div class='paper-box-text' markdown="1">
@@ -196,7 +235,9 @@ Jieyu An, Wan Mohd Nazmee Wan Zainon, **Zhang Hao**
 
 <div class="anchor" id="projects"></div>
 
-<div class="publication-heading"><h2 class="section-title" id="-projects">🤖 <span data-i18n="sec.projects">Projects</span></h2><a href="https://tbxwlkfa.manus.space/" target="_blank" rel="noopener"><span data-i18n="proj.1.link">Live platform</span> <span aria-hidden="true">↗</span></a></div>
+<hr class="ed-rule">
+
+<div class="publication-heading"><h2 class="section-title" id="-projects"><span data-i18n="sec.projects">Projects</span></h2><a href="https://tbxwlkfa.manus.space/" target="_blank" rel="noopener"><span data-i18n="proj.1.link">Live platform</span> <span aria-hidden="true">↗</span></a></div>
 
 <div class='paper-box paper-box--project'>
 <div class='paper-box-image'><div><a href="https://tbxwlkfa.manus.space/" target="_blank" rel="noopener"><img src='/images/emotown.png' alt="EMOTOWN — town-based multi-agent simulation of emotional contagion among LLM agents" loading="lazy"></a></div></div>
@@ -213,13 +254,17 @@ Jieyu An, Wan Mohd Nazmee Wan Zainon, **Zhang Hao**
 
 <div class="anchor" id="honors-and-awards"></div>
 
-<h2 class="section-title" id="-honors-and-awards">🎖 <span data-i18n="sec.honors">Honors and Awards</span></h2>
+<hr class="ed-rule">
+
+<h2 class="section-title" id="-honors-and-awards"><span data-i18n="sec.honors">Honors and Awards</span></h2>
 
 - <span data-i18n="honors.1">**2026.** X.Lab Year Star, XU & X.lab.</span>
 
 <div class="anchor" id="academic-services"></div>
 
-<h2 class="section-title" id="-academic-services">🤝 <span data-i18n="sec.services">Academic Services</span></h2>
+<hr class="ed-rule">
+
+<h2 class="section-title" id="-academic-services"><span data-i18n="sec.services">Academic Services</span></h2>
 
 <span data-i18n="services.intro">Serving as a reviewer for multiple SCI/EI journals and top AI conferences.</span>
 
